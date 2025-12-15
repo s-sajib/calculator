@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title></title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Calculator APP built with Vanilla JavaScript</h1>
+    </header>
+    <div class="flex-container">
+      <div class="log">
+        <h2>Debug Log:</h2>
+
+        <ul class="log-messages"></ul>
+      </div>
+      <div class="calculator-container">
+        <div class="calculator-display">00</div>
+        <div class="buttons-container">
+          <button class="button button-big button-clear" data-action="clear">
+            C
+          </button>
+          <button class="button button-small button-del" data-action="delete">
+            DEL
+          </button>
+          <button
+            class="button button-small button-operator"
+            data-action="operator"
+            data-operator="/"
+          >
+            /
+          </button>
+
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="7"
+          >
+            7
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="8"
+          >
+            8
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="9"
+          >
+            9
+          </button>
+          <button
+            class="button button-small button-operator"
+            data-action="operator"
+            data-operator="*"
+          >
+            *
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="4"
+          >
+            4
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="5"
+          >
+            5
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="6"
+          >
+            6
+          </button>
+          <button
+            class="button button-small button-operator"
+            data-action="operator"
+            data-operator="-"
+          >
+            -
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="1"
+          >
+            1
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="2"
+          >
+            2
+          </button>
+          <button
+            class="button button-small button-number"
+            data-action="number"
+            data-value="3"
+          >
+            3</button
+          ><button
+            class="button button-small button-operator"
+            data-action="operator"
+            data-operator="+"
+          >
+            +
+          </button>
+          <button class="button button-decimal" data-action="decimal">.</button>
+          <button
+            class="button zero-button button-number"
+            data-action="number"
+            data-value="0"
+          >
+            0
+          </button>
+          <button class="button equal-sign button-big" data-action="calculate">
+            =
+          </button>
+        </div>
+      </div>
+    </div>
+    <!--[if lt IE 7]>
+      <p class="browsehappy">
+        You are using an <strong>outdated</strong> browser. Please
+        <a href="#">upgrade your browser</a> to improve your experience.
+      </p>
+    <![endif]-->
+
+    <script src="./script.js" async defer></script>
+  </body>
+</html>
